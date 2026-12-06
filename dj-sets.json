@@ -1,0 +1,21 @@
+{
+  "schema": "kittyluck-dj-v1",
+  "sets": [
+    {
+      "id": "SET-001",
+      "date": "2026-12-06",
+      "time": "21:00",
+      "dj": "DJ ------",
+      "note": "",
+      "archiveUrl": "",
+      "tracks": [
+        {
+          "order": 1,
+          "title": "Velvet Shuffle",
+          "artist": "",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
