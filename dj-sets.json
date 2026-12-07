@@ -34,6 +34,11 @@
         {"order": 1, "title": "Moonlit Table", "artist": "", "url": ""},
         {"order": 2, "title": "Double or Nothing", "artist": "", "url": ""},
         {"order": 3, "title": "Lucky Encore", "artist": "", "url": ""}
+        {"order": 4, "title": "Lucky Paws", "artist": "", "url": ""},
+        {"order": 5, "title": "Golden Dice", "artist": "", "url": ""},
+        {"order": 6, "title": "Neon Roulette", "artist": "", "url": ""},
+        {"order": 7, "title": "Ace After Dark", "artist": "", "url": ""},
+        {"order": 8, "title": "Soft Bet", "artist": "", "url": ""},
       ]
     }
   ]
