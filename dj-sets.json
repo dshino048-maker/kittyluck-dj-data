@@ -41,5 +41,25 @@
         {"order": 8, "title": "Soft Bet", "artist": "", "url": ""},
       ]
     }
+    {
+      "id": "SET-003",
+      "date": "2026-12-08",
+      "time": "21:00",
+      "dj": "DJ にゃんぺろ",
+      "note": "",
+      "archiveUrl": "",
+      "tracks": [
+        {"order": 1, "title": "Velvet Shuffle", "artist": "", "url": ""},
+        {"order": 2, "title": "Midnight Jackpot", "artist": "", "url": ""},
+        {"order": 3, "title": "Emerald Lounge", "artist": "", "url": ""},
+        {"order": 4, "title": "Lucky Paws", "artist": "", "url": ""},
+        {"order": 5, "title": "Golden Dice", "artist": "", "url": ""},
+        {"order": 6, "title": "Neon Roulette", "artist": "", "url": ""},
+        {"order": 7, "title": "Ace After Dark", "artist": "", "url": ""},
+        {"order": 8, "title": "Soft Bet", "artist": "", "url": ""},
+        {"order": 9, "title": "House of Hearts", "artist": "", "url": ""},
+        {"order": 10, "title": "Satin Nights", "artist": "", "url": ""},
+        {"order": 11, "title": "Last Call", "artist": "", "url": ""},
+        {"order": 12, "title": "One More Spin", "artist": "", "url": ""}
   ]
 }
